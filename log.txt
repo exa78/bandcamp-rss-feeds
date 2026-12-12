@@ -1,15 +1,15 @@
 [user_orchestrator.py]: Starting
 [user_orchestrator.py]: Clearing existing items from items.rss
 [user_orchestrator.py]: Prepping SSF files based on current users...
-[following_parser:exa78]: Found 2581 links...
-[following_parser:exa78]: Removed 2 artists that exa78 no longer follows
-[following_parser:exa78]: Found 13 new following items
+[following_parser:exa78]: Found 2585 links...
+[following_parser:exa78]: Removed 1 artists that exa78 no longer follows
+[following_parser:exa78]: Found 4 new following items
 [following_parser:exa78]: Exited successfully
 [collection_parser:exa78]: Found 0 links...
 [collection_parser:exa78]: Found 0 new collection items
 [collection_parser:exa78]: Exited successfully
-[wishlist_parser:exa78]: Found 1863 links...
-[wishlist_parser:exa78]: Found 4 new wishlist items
+[wishlist_parser:exa78]: Found 1865 links...
+[wishlist_parser:exa78]: Found 5 new wishlist items
 [wishlist_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://cultofoccult.bandcamp.com/music]
 [release_parser:exa78]: Found 13 links...
@@ -909,7 +909,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://funeralmoonrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://glassthroatrecordings.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -917,7 +917,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://ferrumnox.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://frailhandsdestroyeachother.bandcamp.com/music]
 [release_parser:exa78]: Found 12 links...
@@ -1274,7 +1274,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://kiandray.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 5 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://gorguts.bandcamp.com/music]
 [release_parser:exa78]: Found 6 links...
@@ -1582,7 +1582,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://heavypsychsoundsrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 4 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://currentsct.bandcamp.com/music]
 [release_parser:exa78]: Found 2 links...
@@ -1769,8 +1769,8 @@
 [release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://cosmicparadigm.bandcamp.com/music]
-[release_parser:exa78]: Found 3 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 4 links...
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://avneya.bandcamp.com/music]
 [release_parser:exa78]: Found 1 links...
@@ -2127,7 +2127,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://risingfuzz.bandcamp.com/music]
 [release_parser:exa78]: Found 18 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://erang.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -2472,7 +2472,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://sludgecrow.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://corpsegarden.bandcamp.com/music]
 [release_parser:exa78]: Found 3 links...
@@ -2988,7 +2988,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://internetdaemon.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://fracturus.bandcamp.com/music]
 [release_parser:exa78]: Found 4 links...
@@ -3805,7 +3805,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://carnosus.bandcamp.com/music]
 [release_parser:exa78]: Found 7 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://echooftheia.bandcamp.com/music]
 [release_parser:exa78]: Found 1 links...
@@ -4609,7 +4609,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://cavebirdrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 2 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://inferi.bandcamp.com/music]
 [release_parser:exa78]: Found 12 links...
@@ -4621,7 +4621,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://heatcrimes.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://noekk.bandcamp.com/music]
 [release_parser:exa78]: Found 7 links...
@@ -4800,8 +4800,8 @@
 [release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://transitmethod.bandcamp.com/music]
-[release_parser:exa78]: Found 7 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 8 links...
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://vicisolumrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -4924,8 +4924,8 @@
 [release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://crowsnestrecords.bandcamp.com/music]
-[release_parser:exa78]: Found 14 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 15 links...
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://saevusfinis.bandcamp.com/music]
 [release_parser:exa78]: Found 1 links...
@@ -4952,8 +4952,8 @@
 [release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://firesinthedistance.bandcamp.com/music]
-[release_parser:exa78]: Found 6 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 7 links...
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://okgoodnight.bandcamp.com/music]
 [release_parser:exa78]: Found 3 links...
@@ -5089,7 +5089,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://astronomyrecordingmusic.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 2 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://carbontomb-label.bandcamp.com/music]
 [release_parser:exa78]: Found 1 links...
@@ -5141,7 +5141,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://awakeningrecordscn.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 5 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://tooh1.bandcamp.com/music]
 [release_parser:exa78]: Found 13 links...
@@ -5201,7 +5201,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://obsidianone.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://prometeus666.bandcamp.com/music]
 [release_parser:exa78]: Found 6 links...
@@ -5713,7 +5713,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://fiadh.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 3 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://miserereluminis.bandcamp.com/music]
 [release_parser:exa78]: Found 3 links...
@@ -6281,7 +6281,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://eyeofmensis.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://braintentacles.bandcamp.com/music]
 [release_parser:exa78]: Found 1 links...
@@ -7098,7 +7098,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://vikingdigital.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://sulphur-rec.bandcamp.com/music]
 [release_parser:exa78]: Found 12 links...
@@ -7702,7 +7702,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://thediggingsquid.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://hailinfernaldarkness.bandcamp.com/music]
 [release_parser:exa78]: Found 9 links...
@@ -8318,7 +8318,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://monolithe.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://endlessautumn.bandcamp.com/music]
 [release_parser:exa78]: Found 1 links...
@@ -8374,7 +8374,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://fetznerdeathrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://gsproduction.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -8967,7 +8967,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://gravenchalice.bandcamp.com/music]
 [release_parser:exa78]: Found 9 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://sentientruin.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -9139,7 +9139,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://nuclearblast.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://moribundrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -9195,7 +9195,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://avantgardemusic.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 2 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://esoctrilihum.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -9371,7 +9371,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://insideoutmusic.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://cloneaqualungseries.bandcamp.com/music]
 [release_parser:exa78]: Found 18 links...
@@ -9933,7 +9933,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://cleopatrarecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 1 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://swans.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -10229,7 +10229,7 @@
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://infinitefog.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://newworldrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
@@ -10287,61 +10287,77 @@
 [release_parser:exa78]: Found 16 links...
 [release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://kvelgeyst.bandcamp.com/music]
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://kvelgeyst.bandcamp.com/music]
 [release_parser:exa78]: Found 2 links...
-[release_parser:exa78]: Found 2 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://bosse-de-nage.bandcamp.com/music]
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://bosse-de-nage.bandcamp.com/music]
 [release_parser:exa78]: Found 9 links...
-[release_parser:exa78]: Found 9 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://midnightwerewolfrecords.bandcamp.com/music]
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://midnightwerewolfrecords.bandcamp.com/music]
 [release_parser:exa78]: Found 16 links...
-[release_parser:exa78]: Found 16 new release items
+[release_parser:exa78]: Found 0 new release items
 [release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://vitrifiedentity.bandcamp.com/music]
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://vitrifiedentity.bandcamp.com/music]
+[release_parser:exa78]: Found 3 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://spheron.bandcamp.com/music]
+[release_parser:exa78]: Found 2 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://enanou.bandcamp.com/music]
+[release_parser:exa78]: Found 6 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://angelrising.bandcamp.com/music]
+[release_parser:exa78]: Found 14 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://azathothsleep.bandcamp.com/music]
+[release_parser:exa78]: Found 2 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://angest.bandcamp.com/music]
+[release_parser:exa78]: Found 1 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://plasmodiumdeath.bandcamp.com/music]
+[release_parser:exa78]: Found 1 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://voidparadigm.bandcamp.com/music]
+[release_parser:exa78]: Found 4 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://bongripper.bandcamp.com/music]
+[release_parser:exa78]: Found 20 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [https://haxandraok.bandcamp.com/music]
+[release_parser:exa78]: Found 1 links...
+[release_parser:exa78]: Found 0 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://khonsu.bandcamp.com/music]
 [release_parser:exa78]: Found 3 links...
 [release_parser:exa78]: Found 3 new release items
 [release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://spheron.bandcamp.com/music]
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://armagedda.bandcamp.com/music]
+[release_parser:exa78]: Found 11 links...
+[release_parser:exa78]: Found 11 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://outremetal.bandcamp.com/music]
+[release_parser:exa78]: Found 5 links...
+[release_parser:exa78]: Found 5 new release items
+[release_parser:exa78]: Exited successfully
+[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://deathlessvoid.bandcamp.com/music]
 [release_parser:exa78]: Found 2 links...
 [release_parser:exa78]: Found 2 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://enanou.bandcamp.com/music]
-[release_parser:exa78]: Found 6 links...
-[release_parser:exa78]: Found 6 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://angelrising.bandcamp.com/music]
-[release_parser:exa78]: Found 14 links...
-[release_parser:exa78]: Found 14 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://azathothsleep.bandcamp.com/music]
-[release_parser:exa78]: Found 2 links...
-[release_parser:exa78]: Found 2 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://angest.bandcamp.com/music]
-[release_parser:exa78]: Found 1 links...
-[release_parser:exa78]: Found 1 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://plasmodiumdeath.bandcamp.com/music]
-[release_parser:exa78]: Found 1 links...
-[release_parser:exa78]: Found 1 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://voidparadigm.bandcamp.com/music]
-[release_parser:exa78]: Found 4 links...
-[release_parser:exa78]: Found 4 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://bongripper.bandcamp.com/music]
-[release_parser:exa78]: Found 20 links...
-[release_parser:exa78]: Found 20 new release items
-[release_parser:exa78]: Exited successfully
-[release_parser:exa78]: Pinging bandcamp release feed for user exa78 [NEW: https://haxandraok.bandcamp.com/music]
-[release_parser:exa78]: Found 1 links...
-[release_parser:exa78]: Found 1 new release items
 [release_parser:exa78]: Exited successfully
 [rss_aggregator.py:unknown user...]: Created item Following update for **exa78**
 [rss_aggregator.py:unknown user...]: Created item Wishlist update for **exa78**
 [rss_aggregator.py:unknown user...]: Created item Release update for **exa78**
 [rss_aggregator.py:exa78]: updating items.rss with 3 updates for this user
-[user_orchestrator.py]: Updating final.rss at 2026-12-11 05:42:33.483294
+[user_orchestrator.py]: Updating final.rss at 2026-12-12 05:30:32.260961
 [user_orchestrator.py]: Exited successfully
